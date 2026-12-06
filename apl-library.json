@@ -1,0 +1,20 @@
+{
+  "name": "pykalman",
+  "package": "pykalman",
+  "version": "1.0.0",
+  "title": "مكتبة pykalman — مكتبة build_tools للغة APL للغة APL",
+  "description": "مكتبة build_tools للغة APL. كلمات عربية للغة APL تلف حزمة build_tools.",
+  "entry": "pykalman_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pykalman"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pykalman"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pykalman"
+}
